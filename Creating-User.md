@@ -1,5 +1,7 @@
 Authentication: Not Required
+
 HTTP Method: POST
+
 Endpoint: /v0/users
 
 Parameters:
