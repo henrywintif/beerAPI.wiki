@@ -15,4 +15,4 @@
 **Returns:**
 * unique_id
 * name
-* any other attributes that belong to the beer
+* _any other attributes that belong to the beer_
