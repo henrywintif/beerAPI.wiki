@@ -1,14 +1,13 @@
-Authentication: Not Required  
-HTTP Method: POST  
-Endpoint: /v0/users  
+**Authentication:** Not Required  
+**HTTP Method:** POST  
+**Endpoint:** /v0/users  
 
-Parameters:
+**Parameters:**
 * username (string)
 * password (string)
 * email (string)
 
-Returns:
-(JSON Object)
+**Returns:**
 * api_key
 * expires
 * username
